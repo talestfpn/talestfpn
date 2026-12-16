@@ -62,13 +62,13 @@
 
 <img src="profile/title-6.svg" width="100%" alt="Atividade" />
 
-<img src="profile/stats.svg" width="100%" alt="Dados públicos. 14 repositórios, 2 estrelas, 68 contribuições, 16 dias ativos, 4 dias seguidos" />
+<img src="profile/stats.svg" width="100%" alt="Dados públicos. 15 repositórios, 2 estrelas, 70 contribuições, 17 dias ativos, 4 dias seguidos" />
 
-<img src="profile/langs.svg" width="100%" alt="Jupyter Notebook 35,1%, C# 30,5%, TypeScript 14,0%, Python 5,6%, GDShader 3,3%, Outras 11,5%" />
+<img src="profile/langs.svg" width="100%" alt="Jupyter Notebook 34,6%, C# 30,1%, TypeScript 13,9%, Python 6,8%, GDShader 3,2%, Outras 11,4%" />
 
-<img src="profile/heatmap.svg" width="100%" alt="68 contribuições em 365 dias" />
+<img src="profile/heatmap.svg" width="100%" alt="70 contribuições em 365 dias" />
 
-<img src="profile/heatmap-3d.svg" width="100%" alt="68 contribuições em 365 dias. A altura indica o total diário, com pico de 8." />
+<img src="profile/heatmap-3d.svg" width="100%" alt="70 contribuições em 365 dias. A altura indica o total diário, com pico de 8." />
 
 <img src="profile/title-7.svg" width="100%" alt="Contato" />
 
