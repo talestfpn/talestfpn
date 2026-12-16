@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="880" height="120" role="img">
+<title>Obrigado pela visita!</title>
+<style>
+.cursor{animation:blink 1.1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<text x="433" y="34" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="16" fill="#54d9ef" font-weight="600" text-anchor="middle">✓ build passed  ·  obrigado pela visita</text><g class="cursor"><rect x="630" y="20" width="8" height="17" rx="0" fill="#ad91ff" stroke="none"/></g><defs><linearGradient id="wave"><stop stop-color="#452580"/><stop offset="1" stop-color="#117486"/></linearGradient></defs>
+<path fill="url(#wave)" opacity=".35" d="M0 62C183 26 276 102 492 61S780 40 880 58V120H0Z"/>
+<path fill="url(#wave)" d="M0 86C170 57 322 111 531 81S776 68 880 84V120H0Z"/>
+</svg>

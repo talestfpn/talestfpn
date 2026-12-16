@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 246" width="440" height="246" role="img">
+<title>Alertas de segurança • Se o capacete some por um instante atrás de uma coluna, quando o app deve avisar? Estou estudando esse intervalo. (Visão computacional, PWA)</title>
+<style>
+.cursor{animation:blink 1.1s step-end infinite}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="438" height="244" rx="14" fill="#11131b" stroke="#292e42"/><defs><linearGradient id="shade" x2="1" y2="1">
+<stop stop-color="#48e599" stop-opacity=".14"/><stop offset="1" stop-color="#48e599" stop-opacity="0"/>
+</linearGradient></defs><rect x="1" y="1" width="438" height="244" rx="14" fill="url(#shade)" stroke="none"/><text x="22" y="35" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="14" fill="#48e599" font-weight="700" text-anchor="start">EPI EDGE GUARD</text><text x="418" y="35" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="14" fill="#48e599" font-weight="600" text-anchor="end">Pesquisa ↗</text><text x="21" y="76" font-family="Segoe UI,Arial,sans-serif" font-size="28" fill="#f0f2ff" font-weight="700" text-anchor="start">Alertas de segurança</text><text x="22" y="108" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#dae0f3" font-weight="400" text-anchor="start">Se o capacete some por um instante atrás</text><text x="22" y="131" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#dae0f3" font-weight="400" text-anchor="start">de uma coluna, quando o app deve avisar?</text><text x="22" y="154" font-family="Segoe UI,Arial,sans-serif" font-size="18" fill="#dae0f3" font-weight="400" text-anchor="start">Estou estudando esse intervalo.</text><rect x="22" y="198" width="187" height="28" rx="14" fill="#48e59912" stroke="#48e59966"/><text x="115.5" y="217" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="14" fill="#48e599" font-weight="600" text-anchor="middle">Visão computacional</text><rect x="216" y="198" width="48" height="28" rx="14" fill="#48e59912" stroke="#48e59966"/><text x="240.0" y="217" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="14" fill="#48e599" font-weight="600" text-anchor="middle">PWA</text>
+</svg>

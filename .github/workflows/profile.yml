@@ -1,0 +1,38 @@
+name: Atualizar perfil
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 9 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'talestfpn/talestfpn' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Gerar SVGs
+        env:
+          PROFILE_GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python scripts/profile_svg.py
+      - name: Conferir arquivos
+        run: python -m unittest discover -s scripts
+      - name: Publicar apenas se houver mudanças
+        run: |
+          git add -- profile/*.svg README.md
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Atualiza atividade do perfil"
+          git push origin HEAD:main
